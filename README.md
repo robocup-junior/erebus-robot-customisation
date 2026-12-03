@@ -69,3 +69,7 @@ Erebus reads the exported JSON, so the keys and field names in `src/robot` must 
 ## Copyright
 
 © 2020–2026 Erebus Development Team
+
+## Licence
+
+GNU Affero General Public License v3.0 or later (`LICENSE`). The libraries are under their own licences (each package in `node_modules/`). The RoboCupJunior Rescue logo (`src/assets/images/robocup.png`) belongs to the RoboCup Federation and is not covered by it.
